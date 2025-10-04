@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinoth K - CV</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a0033);
+      color: #f5f5f5;
+    }
+    nav {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(6px);
+      padding: 10px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      z-index: 10;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    header {
+      padding: 120px 20px 60px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header h3 {
+      font-weight: 400;
+      color: #ccc;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    section h2 {
+      color: #ffcc00;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #333;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .skills span {
+      display: inline-block;
+      margin: 5px;
+      padding: 8px 12px;
+      border: 1px solid #ffcc00;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255,255,255,0.05);
+      margin-top: 40px;
+    }
+    .contact a {
+      color: #ffcc00;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#interests">Interests</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Vinoth K</h1>
+    <h3>Sr. IT Systems Specialist</h3>
+    <div class="contact">
+      <a href="mailto:kumarvinothk@ymail.com">Email</a>|
+      <a href="https://www.linkedin.com/in/vinoth2" target="_blank">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>11+ years of IT Tech n Ops | Specialist in Startups | Apple Geek | Jamf | ITIL | AWS | IT Site Lead | Tech Savvy!<br>
+    IT Managerial exp - 5 yrs | IT Tech exp - 6 yrs</p>
+  </section>
+
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <ul>
+      <li><strong>Blink Health India Pvt Ltd</strong> - IT Service Tech (07/2022 - Present)<br>Building IT dept from scratch | Acting as Global IT Leader | Super admin for Okta/Gsuite/MS Apps/Slack | IT SOP/Policy/KB creator | Vendor & Budget Management | ISO/IEC 27001 Implementation</li><br>
+      <li><strong>Groupon</strong> - Sr. IT Analyst (2016 - 2018)<br>First local IT guy for India (~650 EU) | ITIL Framework | Team Lead (6 members)</li><br>
+      <li><strong>LinkedIn</strong> (Nfinity) - IT Support Engineer (2014 - 2016)<br>First HD guy in IT India (~700 EU) | Global IT Support | Automation Project | Shift Lead/QM</li><br>
+      <li><strong>SAP Labs</strong> (Inknowtek) - Remote Support Engineer</li><br>
+      <li><strong>Extreme Networks</strong> - IT Systems Specialist (2013 - 2014)</li><br>
+      <li><strong>FIS</strong> - IT Support Engineer (2012 - 2013)</li><br>
+      <li><strong>ValuePoint</strong> - Trainee Engineer (2011 - 2012)</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>Mac OS</span><span>Windows OS</span><span>Jamf Pro</span><span>O365</span><span>SSO</span><span>Vendor Mgmt</span><span>IT Ops</span><span>AWS</span><span>Networking</span><span>ITIL</span><span>Mentorship</span><span>Cloud</span>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p>B.E (ECE), TEC, Anna University, Chennai (2002 - 2006)<br>
+    Freelancer / Hardware Tech (2006 - 2010)</p>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>ITIL 4 Foundation - Candidate #9980039139973368</li>
+      <li>AWS Certified Cloud Practitioner - Validation #V2F4TZCBE1RQQN9Q</li>
+      <li>Azure Fundamentals AZ-900 - Certification #1223-4470</li>
+    </ul>
+  </section>
+
+  <section id="interests">
+    <h2>Interests</h2>
+    <p>IT Webinars | Break/Fix IT Stuff | Driving | Swimming | Workouts</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Vinoth K | Built with ❤️ on GitHub Pages</p>
+  </footer>
+</body>
+</html>
